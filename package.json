@@ -1,0 +1,19 @@
+{
+  "name": "hcai-ui",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md,js}\"",
+    "web:dev": "pnpm --filter=web dev",
+    "@hcai/cli": "pnpm --filter=@hcai/cli start:dev",
+    "pub:beta": "cd packages/cli && pnpm pub:beta",
+    "pub:release": "cd packages/cli && pnpm pub:release"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.1",
+    "turbo": "^2.5.4"
+  },
+  "packageManager": "pnpm@9.0.0"
+}
